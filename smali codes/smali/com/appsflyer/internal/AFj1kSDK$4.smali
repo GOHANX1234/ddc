@@ -1,0 +1,97 @@
+.class final Lcom/appsflyer/internal/AFj1kSDK$4;
+.super Li6/m;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/appsflyer/internal/AFj1kSDK;->H_(Ljava/lang/String;)Landroid/os/Parcelable;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Li6/m;",
+        "Lkotlin/jvm/functions/Function0<",
+        "TT;>;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+.end annotation
+
+
+# instance fields
+.field private synthetic $getCurrencyIso4217Code:Ljava/lang/String;
+
+.field private synthetic getRevenue:Lcom/appsflyer/internal/AFj1kSDK;
+
+
+# direct methods
+.method constructor <init>(Lcom/appsflyer/internal/AFj1kSDK;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/appsflyer/internal/AFj1kSDK$4;->getRevenue:Lcom/appsflyer/internal/AFj1kSDK;
+
+    .line 3
+    iput-object p2, p0, Lcom/appsflyer/internal/AFj1kSDK$4;->$getCurrencyIso4217Code:Ljava/lang/String;
+
+    .line 5
+    const/4 p1, 0x0
+
+    .line 6
+    invoke-direct {p0, p1}, Li6/m;-><init>(I)V
+
+    .line 9
+    return-void
+.end method
+
+
+# virtual methods
+.method public final J_()Landroid/os/Parcelable;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TT;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/appsflyer/internal/AFj1kSDK$4;->getRevenue:Lcom/appsflyer/internal/AFj1kSDK;
+
+    .line 3
+    iget-object v0, v0, Lcom/appsflyer/internal/AFj1kSDK;->getCurrencyIso4217Code:Landroid/content/Intent;
+
+    .line 5
+    iget-object v1, p0, Lcom/appsflyer/internal/AFj1kSDK$4;->$getCurrencyIso4217Code:Ljava/lang/String;
+
+    .line 7
+    invoke-virtual {v0, v1}, Landroid/content/Intent;->getParcelableExtra(Ljava/lang/String;)Landroid/os/Parcelable;
+
+    .line 10
+    move-result-object v0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public final synthetic invoke()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/appsflyer/internal/AFj1kSDK$4;->J_()Landroid/os/Parcelable;
+
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+.end method

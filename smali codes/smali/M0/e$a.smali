@@ -1,0 +1,60 @@
+.class public final LM0/e$a;
+.super Landroid/content/BroadcastReceiver;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = LM0/e;-><init>(Landroid/content/Context;LQ0/c;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:LM0/e;
+
+
+# direct methods
+.method constructor <init>(LM0/e;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, LM0/e$a;->a:LM0/e;
+
+    .line 3
+    invoke-direct {p0}, Landroid/content/BroadcastReceiver;-><init>()V
+
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public onReceive(Landroid/content/Context;Landroid/content/Intent;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "context"
+
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    const-string p1, "intent"
+
+    .line 8
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    iget-object p1, p0, LM0/e$a;->a:LM0/e;
+
+    .line 13
+    invoke-virtual {p1, p2}, LM0/e;->k(Landroid/content/Intent;)V
+
+    .line 16
+    return-void
+.end method
